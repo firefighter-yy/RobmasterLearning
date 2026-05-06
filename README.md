@@ -6,7 +6,7 @@
 
 | 目录 | 说明 |
 |---|---|
-| `bash/` | Linux Shell 基础 — 前 40 个知识点 demo |
+| `bash/` | Linux Shell 基础 — 前 40 个知识点有对应 demo |
 | `Perceptron/` | 机器学习基础 — 感知机实现 |
 | `ROS2(practice)/` | ROS2 实践 — 节点构造、C++ 特性、话题通信 |
 | `ros2(theory)/` | ROS2 理论 — QoS、Action、参数、生命周期等 demo |
