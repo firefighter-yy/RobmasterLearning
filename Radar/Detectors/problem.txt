@@ -1,0 +1,5 @@
+preProcess中makeRectSafe
+preProcess中Rect target=..., (it->x2) - (it->x1)与(it->y2) - (it->y2)未判断负值
+关于深拷贝占用的内存，若车辆多且图像大
+在depthProcesser.cpp中，删除队列较老的循环。i<MaxPointsNum可能实际一帧点云点数少于这个值。
+

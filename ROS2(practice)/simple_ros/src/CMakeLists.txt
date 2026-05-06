@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.5)
+project(simple)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+add_executable(simple_node simple.cpp)
+ament_target_dependencies(simple_node rclcpp)
+install(TARGETS simple_node DESTINATION lib/simple)
+ament_package()

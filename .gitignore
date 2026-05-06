@@ -1,0 +1,56 @@
+# 编译生成的文件
+build/
+*/build/
+*.o
+*.so
+*.a
+a.out
+*.bin
+*.exe
+*.out
+
+# IDE 配置
+.vscode/
+.idea/
+
+# CMake 缓存
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeUserPresets.json
+CTestTestfile.cmake
+*.cmake
+
+# 日志文件
+*.log
+
+# ROS2 编译安装目录
+install/
+log/
+
+# ROS2 ament 生成文件
+AMENT_IGNORE
+ament_cmake_*/
+
+# 临时文件
+*.tmp
+*.swp
+*.bak
+*.backup
+.backup_current/
+
+# 可执行文件
+daheng_camera
+learn1
+learn1_node
+cpp_node
+novel_pub_topic
+
+# 厂商SDK
+DaHengCamera/lib/
+HaiKangCamera/lib/
+Camera/lib/
+DaHengCamera/include/
+HaiKangCamera/include/
+Camera/include/
