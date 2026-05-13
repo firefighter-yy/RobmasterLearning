@@ -37,6 +37,7 @@ Shell 基础 → 感知机 → ROS2 → 相机驱动 → 雷达
 - DaHeng 相机 SDK
 - HaiKang 相机 SDK
 - ROS2 Jazzy
+- TensorRT10.16.1
 
 ## 各模块说明
 
@@ -76,6 +77,8 @@ Shell 基础 → 感知机 → ROS2 → 相机驱动 → 雷达
 | `Common/` | 公共模块 |
 
 **git_learn/** — Git 基础操作笔记（init、add、commit、push、分支管理），学习资料为狂神说 Java 与交互式学习网站。
+
+**TensorRT** —— 有关tensorrt的基础内容，后续会添加demo
 
 **docs/** — 各模块的图解图片，学习对应模块时可配合查看。
 
