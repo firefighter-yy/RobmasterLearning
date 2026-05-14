@@ -14,6 +14,7 @@
 | `HaiKangCamera/` | 海康相机驱动 |
 | `Radar/` | **雷达 — 核心学习内容**（2025 TUP 战队实现代码） |
 | `git_learn/` | Git 学习笔记 |
+| `TensorRT/`  | TensorRT基础 |
 | `docs/` | 各模块配套图解 |
 
 ## 学习路线
