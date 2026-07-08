@@ -34,11 +34,12 @@ Shell 基础 → 感知机 → ROS2 → 相机驱动 → 雷达
 ## 环境配置
 
 - Ubuntu 24.04
+- python >=3.9.25
 - OpenCV >= 4.6.0
 - DaHeng 相机 SDK
 - HaiKang 相机 SDK
 - ROS2 Jazzy
-- TensorRT10.16.1
+- TensorRT10.16.1(可选)
 
 ## 各模块说明
 

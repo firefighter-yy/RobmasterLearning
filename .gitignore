@@ -54,3 +54,12 @@ Camera/lib/
 DaHengCamera/include/
 HaiKangCamera/include/
 Camera/include/
+
+# TensorRT 生成文件
+TensorRT/demo/model/*.engine
+TensorRT/demo/model/*.onnx.data
+TensorRT/demo/__pycache__/
+
+# TensorRT C++ 构建
+TensorRT/demo/cpp/build/
+TensorRT/demo/cpp/bin/
